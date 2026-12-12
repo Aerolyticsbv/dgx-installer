@@ -50,6 +50,18 @@ Happy can't take over a session you started with `dgx` while it runs. Stop it wi
 
 You don't need VS Code. To use it on Windows, install it with the "User Installer" from https://code.visualstudio.com/download, then run the program again.
 
+## Outlook
+
+Claude can read your mail, calendar and contacts. It can't send, change or delete anything.
+
+1. The program has a step "Outlook". In it, a Microsoft window opens in your browser for each account: "aerolytics" and, for some colleagues, also "dronecollege". Sign in with the account the window names. The program waits up to 15 minutes.
+2. Does signing in fail? The program carries on. Run it again later.
+3. Use it with `dgx`, `dgx-happy`, the VS Code profile `DGX` and the Claude app. A session you start on your phone in the Happy app has no Outlook yet. For example, ask: "What are my three newest emails?".
+4. After the installation, quit the Claude app completely and open it again. The app asks once per Outlook tool for permission. Choose "Always allow".
+5. Did you already have DGX? Run the new program once and you get Outlook too.
+
+Be careful: when Claude has just read mail, don't approve an unexpected web request or command. A mail can contain text that tries to make Claude do something.
+
 ## Updates and help
 
 Run the program again to update. Your regular `claude` keeps working with your own Anthropic account. If something doesn't work, ask Stijn.

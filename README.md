@@ -50,6 +50,18 @@ Een sessie die je met `dgx` startte, kan Happy niet overnemen terwijl ze loopt. 
 
 Je hebt VS Code niet nodig. Wil je het op Windows gebruiken, installeer het dan met de "User Installer" van https://code.visualstudio.com/download en draai het programma daarna opnieuw.
 
+## Outlook
+
+Claude kan je mail, agenda en contacten lezen. Het kan niets versturen, wijzigen of wissen.
+
+1. Het programma heeft een stap "Outlook". Daarin opent een Microsoft-venster in je browser per account: "aerolytics" en voor sommige collega's ook "dronecollege". Meld je aan met het account dat het venster noemt. Het programma wacht maximaal 15 minuten.
+2. Lukt het aanmelden niet? Het programma gaat gewoon door. Draai het later opnieuw.
+3. Gebruik het met `dgx`, `dgx-happy`, het VS Code-profiel `DGX` en de Claude-app. Een sessie die je op je telefoon start in de Happy-app heeft nog geen Outlook. Vraag bijvoorbeeld: "Wat zijn mijn drie nieuwste mails?".
+4. Sluit de Claude-app na de installatie helemaal af en open haar opnieuw. De app vraagt één keer per Outlook-hulpmiddel om toestemming. Kies "Always allow" (Altijd toestaan).
+5. Had je DGX al? Draai het nieuwe programma één keer, dan krijg je Outlook ook.
+
+Let op: heeft Claude net mail gelezen, keur dan geen onverwachte webaanvraag of opdracht goed. Een mail kan tekst bevatten die Claude probeert te laten uitvoeren.
+
 ## Bijwerken en hulp
 
 Draai het programma opnieuw om bij te werken. Je gewone `claude` blijft werken met je eigen Anthropic-account. Lukt iets niet, vraag het dan aan Stijn.
