@@ -18,14 +18,6 @@ Dit programma stelt Claude Code en Claude Desktop zo in dat ze het model op de D
 1. Zegt Edge dat het bestand "wordt niet vaak gedownload"? Kies "Behouden".
 2. Open het bestand. Zegt Windows "Windows heeft uw pc beveiligd"? Klik op "Meer informatie" en daarna op "Toch uitvoeren".
 
-## Linux
-
-[Download voor Linux](https://github.com/Aerolyticsbv/dgx-installer/releases/latest/download/dgx-installeren-linux.sh)
-
-1. Rechtsklik op het bestand en kies Eigenschappen.
-2. Zet "Uitvoeren als programma toestaan" aan.
-3. Dubbelklik op het bestand en kies "Uitvoeren".
-
 ## Claude-app instellen
 
 Het programma zet het bestand `.dgx/dgx-claude-desktop.json` in je thuismap. Daarmee stel je de Claude-app één keer in. De menu's staan in de taal van de app; de Nederlandse namen staan tussen haakjes.

@@ -18,14 +18,6 @@ This program sets up Claude Code and Claude Desktop to use the model on the Aero
 1. Does Edge say the file "isn't commonly downloaded"? Choose "Keep".
 2. Open the file. Does Windows say "Windows protected your PC"? Click "More info", then "Run anyway".
 
-## Linux
-
-[Download for Linux](https://github.com/Aerolyticsbv/dgx-installer/releases/latest/download/dgx-installeren-linux.sh)
-
-1. Right-click the file and choose Properties.
-2. Turn on "Allow executing file as program".
-3. Double-click the file and choose "Run".
-
 ## Set up the Claude app
 
 The program puts the file `.dgx/dgx-claude-desktop.json` in your home folder. You use it once to set up the Claude app.
